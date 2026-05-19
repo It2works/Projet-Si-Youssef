@@ -1,5 +1,6 @@
 # ===== Python (backend) =====
-backend/venv/
+**/venv/
+**/.venv/
 **/__pycache__/
 *.py[cod]
 *$py.class
@@ -12,9 +13,9 @@ backend/venv/
 .ruff_cache/
 
 # ===== Node / Frontend =====
-node_modules/
-frontend/dist/
-frontend/.vite/
+**/node_modules/
+**/dist/
+**/.vite/
 .vite/
 *.local
 
@@ -39,6 +40,10 @@ yarn-error.log*
 Thumbs.db
 *.swp
 *.swo
+
+# ===== LibreOffice / Office lock files =====
+.~lock.*#
+~$*
 
 # ===== Cursor / Claude =====
 .claude/

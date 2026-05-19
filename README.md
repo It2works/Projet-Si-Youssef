@@ -1,68 +1,84 @@
-# Industrial Alarm Analyzer
+# Projet SI — El Floudah
 
-AI-powered industrial alarm analysis system, organized as two top-level apps:
+Deux applications indépendantes pour la supervision et l'analyse des alarmes
+du four à arc d'El Floudah.
 
 ```
 .
-├── backend/    # FastAPI + Qwen 2.5 7B service (Python)
-└── frontend/   # React + Vite + TypeScript console (production-grade UI)
+├── dashboard/         # Tableau de bord KPI (Node.js + React)
+└── Alarm Analysis/    # Analyseur IA des alarmes (FastAPI + React TS)
 ```
-
-Both apps run independently and talk to each other via HTTP.
 
 ---
 
-## 1. Backend (port 8000)
+## 1 · `dashboard/` — Tableau de bord alarmes
+
+Visualisation des KPI (ALARME / NORMAL, durées, zones, heatmap…) à partir
+du CSV `FP_05_05_26_simplified.csv`.
+
+**Backend (port 4000)**
 
 ```bash
-./backend/start_api.sh        # HuggingFace transformers backend
-# or
-./backend/start_ollama_api.sh # Ollama backend
+cd dashboard/backend
+npm install
+npm start
 ```
 
-- Swagger docs: http://localhost:8000/docs
-- Health:       http://localhost:8000/api/v1/health
-
-See [`backend/README.md`](backend/README.md) for details and endpoints.
-
-## 2. Frontend (port 5173)
+**Frontend (port 5173)**
 
 ```bash
-cd frontend
-npm install   # only the first time
+cd dashboard/frontend
+npm install
 npm run dev
 ```
 
-Then open http://localhost:5173.
-
-The dev server proxies `/api/*` to `http://localhost:8000`, so no CORS setup
-is needed. To point the frontend at a different API host, copy
-`frontend/.env.example` → `frontend/.env` and set `VITE_API_BASE`.
-
-See [`frontend/README.md`](frontend/README.md) for details.
+Ouvrir <http://localhost:5173>.
 
 ---
 
-## Typical workflow
+## 2 · `Alarm Analysis/` — Analyseur IA des alarmes
 
-1. **Terminal 1** — start the backend:
+API FastAPI propulsée par Qwen 2.5 7B + interface React/TypeScript.
 
-   ```bash
-   ./backend/start_api.sh
-   ```
+**Backend (port 8000)**
 
-2. **Terminal 2** — start the frontend:
+```bash
+# Option A — Ollama (recommandé)
+./"Alarm Analysis"/backend/start_ollama_api.sh
 
-   ```bash
-   cd frontend && npm run dev
-   ```
+# Option B — HuggingFace transformers
+./"Alarm Analysis"/backend/start_api.sh
+```
 
-3. Open http://localhost:5173 — pick a tab (Single / Batch / Stream), edit
-   the JSON payload, click **Send**, and inspect the rich response or raw
-   JSON.
+Swagger : <http://localhost:8000/docs>
 
-## Project documentation
+**Frontend (port 5173)**
 
-- [`QUICKSTART.md`](QUICKSTART.md) – quick start guide
-- [`backend/OLLAMA_README.md`](backend/OLLAMA_README.md) – Ollama setup notes
-- [`1.md`](1.md), [`2.md`](2.md) – original design notes
+```bash
+cd "Alarm Analysis/frontend"
+npm install
+npm run dev
+```
+
+Ouvrir <http://localhost:5173>.
+
+> Les deux frontends utilisent le port `5173` — lance un seul à la fois,
+> ou démarre l'un d'eux avec un port alternatif :
+>
+> ```bash
+> npm run dev -- --port 5174
+> ```
+
+---
+
+## Lancement simultané — quatre terminaux
+
+| Terminal | Commande |
+|---|---|
+| 1 — Dashboard API | `cd dashboard/backend && npm start` |
+| 2 — Dashboard UI | `cd dashboard/frontend && npm run dev` |
+| 3 — Analyse IA API | `./"Alarm Analysis"/backend/start_ollama_api.sh` |
+| 4 — Analyse IA UI | `cd "Alarm Analysis/frontend" && npm run dev -- --port 5174` |
+
+Ouvrir ensuite <http://localhost:5173> (dashboard) et
+<http://localhost:5174> (analyse IA).

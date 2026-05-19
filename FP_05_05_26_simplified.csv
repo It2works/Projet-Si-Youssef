@@ -1,0 +1,454 @@
+﻿État,Date,Heure,Durée,Lieu d'incident,Texte d'alarme
+ALARME,30/04/26,01.18.25 AM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,01/05/26,01.38.21 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,01/05/26,01.39.16 AM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,30/04/26,02.12.50 AM,00.00.00,ADD,[8] : Pre.Alarme Nivel Silo 5 Ferro-Alliages
+ALARME,30/04/26,02.30.21 AM,00.00.00,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+ALARME,05/05/26,02.35.53 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,05/05/26,02.35.53 AM,00.00.00,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,02/05/26,02.53.34 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,02/05/26,02.54.49 AM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,02/05/26,02.56.30 AM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,30/04/26,02.59.40 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,30/04/26,03.00.51 AM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,02/05/26,03.03.45 AM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,01/05/26,03.30.22 AM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,01/05/26,03.31.29 AM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,01/05/26,03.38.33 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,01/05/26,03.39.31 AM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,30/04/26,04.43.43 AM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,29/04/26,07.32.24 AM,00.00.00,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+ALARME,28/04/26,07.47.28 AM,00.00.00,REL,[1]: Alarme Maximum Pression d'eau Refroidissement Cordes Electrodes
+ALARME,28/04/26,07.47.28 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,29/04/26,07.58.32 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,29/04/26,07.58.32 AM,00.00.00,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,30/04/26,08.13.46 AM,00.00.00,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,04/05/26,08.16.14 AM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,04/05/26,08.16.14 AM,00.00.00,FUM,[14] :   Alarme Temperature Sortié Colecteur Fumees
+ALARME,04/05/26,08.16.14 AM,00.00.00,FUM,[13] :   Pre.Alarme Temperature Sortié Colecteur Fumees
+ALARME,04/05/26,08.16.14 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,30/04/26,08.42.53 AM,00.00.00,RAF,[2] :   Alarme Minimum Debit deau Refroidissement Voute
+ALARME,05/05/26,08.43.18 AM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,28/04/26,08.47.48 AM,00.00.00,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+ALARME,28/04/26,08.47.48 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,28/04/26,08.47.48 AM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,28/04/26,08.48.08 AM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,05/05/26,08.55.36 AM,00.00.00,SID,[6] :   Magnéto-thermique Pompe #1 Cent.Hydraulique
+ALARME,05/05/26,08.57.12 AM,00.00.00,REL,[1]: Alarme Maximum Pression d'eau Refroidissement Cordes Electrodes
+ALARME,05/05/26,08.59.12 AM,00.00.00,REL,[2]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 2
+ALARME,05/05/26,08.59.12 AM,00.00.00,REL,[0]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 1
+ALARME,05/05/26,08.59.13 AM,00.00.00,REL,[3]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 3
+ALARME,04/05/26,09.56.34 AM,00.00.00,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+ALARME,05/05/26,10.00.58 AM,00.00.00,SID,[18] :   Alarme Maximum Nivel Res.-Aire Cent.Hydraulique
+ALARME,04/05/26,10.54.55 AM,00.00.00,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,28/04/26,11.25.47 AM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,28/04/26,11.26.22 AM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,28/04/26,11.26.40 AM,00.00.00,SID,[18] :   Alarme Maximum Nivel Res.-Aire Cent.Hydraulique
+ALARME,28/04/26,11.26.50 AM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,28/04/26,11.26.58 AM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,28/04/26,11.27.11 AM,00.00.00,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+ALARME,28/04/26,11.27.11 AM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,28/04/26,11.27.38 AM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,28/04/26,11.28.32 AM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,28/04/26,11.28.35 AM,00.00.00,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+ALARME,28/04/26,11.28.35 AM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,28/04/26,11.29.35 AM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,28/04/26,11.32.34 AM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,28/04/26,11.33.52 AM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,28/04/26,11.35.06 AM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,28/04/26,11.35.45 AM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,28/04/26,11.36.41 AM,00.00.00,SID,[18] :   Alarme Maximum Nivel Res.-Aire Cent.Hydraulique
+ALARME,28/04/26,11.37.31 AM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,01/05/26,11.51.50 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,01/05/26,11.51.50 AM,00.00.00,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,28/04/26,11.53.35 AM,00.00.00,REL,[1]: Alarme Maximum Pression d'eau Refroidissement Cordes Electrodes
+ALARME,28/04/26,11.55.56 AM,00.00.00,REL,[0]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 1
+ALARME,28/04/26,11.55.59 AM,00.00.00,REL,[2]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 2
+ALARME,28/04/26,11.57.06 AM,00.00.00,REL,[3]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 3
+ALARME,04/05/26,12.05.18 PM,00.00.00,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+ALARME,04/05/26,12.05.18 PM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,04/05/26,12.07.40 PM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,30/04/26,12.14.03 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,04/05/26,12.18.46 PM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,04/05/26,12.19.03 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,04/05/26,12.22.18 PM,00.00.00,SID,[6] :   Magnéto-thermique Pompe #1 Cent.Hydraulique
+ALARME,04/05/26,12.22.20 PM,00.00.00,SID,[9] :   Magnéto-thermique Pompe #2 Cent.Hydraulique
+ALARME,04/05/26,12.22.28 PM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,04/05/26,12.23.46 PM,00.00.00,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+ALARME,04/05/26,12.23.46 PM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,28/04/26,12.28.39 PM,00.00.00,REL,[3]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 3
+ALARME,28/04/26,12.28.40 PM,00.00.00,REL,[2]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 2
+ALARME,28/04/26,12.28.42 PM,00.00.00,REL,[0]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 1
+ALARME,28/04/26,12.56.58 PM,00.00.00,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+ALARME,28/04/26,12.56.59 PM,00.00.00,ADD,[1] : Alarme Nivel Silo 1 Ferro-Alliages
+ALARME,28/04/26,01.07.11 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,28/04/26,01.10.15 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,04/05/26,01.51.20 PM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,04/05/26,01.51.21 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,04/05/26,01.52.19 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,30/04/26,02.05.51 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,28/04/26,02.18.22 PM,00.00.00,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+ALARME,04/05/26,02.53.07 PM,00.00.00,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+ALARME,28/04/26,03.03.16 PM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,04/05/26,03.15.36 PM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,04/05/26,03.15.36 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,04/05/26,03.16.37 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,04/05/26,03.25.28 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,04/05/26,03.28.56 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,04/05/26,03.38.59 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,04/05/26,03.38.59 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,01/05/26,03.44.21 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,01/05/26,03.44.21 PM,00.00.00,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,04/05/26,03.52.55 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,04/05/26,03.54.27 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,29/04/26,04.13.43 PM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,28/04/26,04.20.12 PM,00.00.00,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+ALARME,28/04/26,04.21.54 PM,00.00.00,ADD,[1] : Alarme Nivel Silo 1 Ferro-Alliages
+ALARME,29/04/26,04.41.03 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,29/04/26,04.42.10 PM,00.00.00,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+ALARME,29/04/26,04.42.10 PM,00.00.00,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,01/05/26,05.10.01 PM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,01/05/26,05.10.47 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,01/05/26,05.12.16 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,30/04/26,05.25.18 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,30/04/26,05.26.28 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,01/05/26,05.32.41 PM,00.00.00,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+ALARME,01/05/26,05.58.47 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,30/04/26,06.02.55 PM,00.00.00,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,01/05/26,07.07.53 PM,00.00.00,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,01/05/26,07.53.28 PM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,30/04/26,07.53.43 PM,00.00.00,ADD,"[25]: Début du Cycle Refusé, Silo  vid"
+ALARME,30/04/26,07.53.43 PM,00.00.00,ADD,[9] : Alarme Nivel Silo 5 Ferro-Alliages
+ALARME,01/05/26,07.54.15 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,30/04/26,08.00.42 PM,00.00.00,ADD,[9] : Alarme Nivel Silo 5 Ferro-Alliages
+ALARME,01/05/26,08.14.30 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,01/05/26,08.15.39 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,30/04/26,08.21.29 PM,00.00.00,ADD,"[25]: Début du Cycle Refusé, Silo  vid"
+ALARME,29/04/26,08.26.04 PM,00.00.00,ADD,[8] : Pre.Alarme Nivel Silo 5 Ferro-Alliages
+ALARME,29/04/26,08.58.01 PM,00.00.00,ADD,[8] : Pre.Alarme Nivel Silo 5 Ferro-Alliages
+ALARME,28/04/26,10.33.48 PM,00.00.00,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+ALARME,28/04/26,10.33.49 PM,00.00.00,ADD,[1] : Alarme Nivel Silo 1 Ferro-Alliages
+ALARME,28/04/26,11.03.17 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,28/04/26,11.03.17 PM,00.00.00,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,01/05/26,11.13.51 PM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,01/05/26,11.14.45 PM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,28/04/26,12.03.21 AM,00.00.00,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+ALARME,30/04/26,12.11.07 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,30/04/26,12.11.07 AM,00.00.00,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,29/04/26,12.40.47 AM,00.00.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,29/04/26,12.40.48 AM,00.00.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,29/04/26,12.41.14 AM,00.00.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,30/04/26,02.12.01 AM,00.53.36,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,30/04/26,02.12.01 AM,02.00.54,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,30/04/26,02.12.01 AM,02.00.54,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,30/04/26,02.12.19 AM,05.14.17,ADD,[8] : Pre.Alarme Nivel Silo 5 Ferro-Alliages
+NORMAL,02/05/26,02.32.03 AM,03.17.17,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,02/05/26,02.32.03 AM,03.18.11,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,02/05/26,02.57.36 AM,00.01.06,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,02/05/26,02.57.39 AM,00.02.50,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,03.30.38 AM,01.51.22,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,03.32.06 AM,00.01.43,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,01/05/26,03.32.06 AM,01.53.45,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,03.32.09 AM,00.00.40,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,02/05/26,03.47.14 AM,00.43.28,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,30/04/26,04.46.55 AM,00.03.11,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,30/04/26,04.46.58 AM,01.46.06,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,06.14.53 AM,02.35.22,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,06.14.53 AM,02.36.20,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,07.12.50 AM,11.12.08,ADD,[9] : Alarme Nivel Silo 5 Ferro-Alliages
+NORMAL,01/05/26,07.12.53 AM,29.00.03,ADD,[8] : Pre.Alarme Nivel Silo 5 Ferro-Alliages
+NORMAL,28/04/26,07.47.36 AM,00.00.08,REL,[1]: Alarme Maximum Pression d'eau Refroidissement Cordes Electrodes
+NORMAL,28/04/26,07.47.36 AM,00.00.08,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,05/05/26,09.10.07 AM,00.14.31,SID,[6] :   Magnéto-thermique Pompe #1 Cent.Hydraulique
+NORMAL,05/05/26,09.10.40 AM,00.27.22,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,05/05/26,09.12.37 AM,00.13.24,REL,[3]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 3
+NORMAL,05/05/26,09.12.37 AM,00.13.25,REL,[2]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 2
+NORMAL,05/05/26,09.12.37 AM,00.15.25,REL,[1]: Alarme Maximum Pression d'eau Refroidissement Cordes Electrodes
+NORMAL,05/05/26,09.12.37 AM,00.13.25,REL,[0]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 1
+NORMAL,05/05/26,09.12.37 AM,06.36.43,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,05/05/26,09.12.37 AM,06.36.43,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,30/04/26,10.31.37 AM,08.01.15,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+NORMAL,30/04/26,10.31.37 AM,07.31.56,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,30/04/26,10.31.37 AM,02.17.50,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,30/04/26,10.31.37 AM,01.48.43,RAF,[2] :   Alarme Minimum Debit deau Refroidissement Voute
+NORMAL,05/05/26,11.16.34 AM,01.15.36,SID,[18] :   Alarme Maximum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,11.26.19 AM,00.00.32,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.26.19 AM,02.38.11,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,11.26.20 AM,02.38.32,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.26.24 AM,00.00.02,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.27.10 AM,00.00.30,SID,[18] :   Alarme Maximum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,11.27.10 AM,02.39.22,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+NORMAL,28/04/26,11.27.10 AM,00.00.12,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.27.13 AM,00.00.23,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.27.16 AM,00.00.05,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.28.34 AM,00.00.56,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.28.34 AM,00.01.23,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+NORMAL,28/04/26,11.28.34 AM,00.00.01,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.28.38 AM,00.00.03,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.32.38 AM,00.03.03,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.35.04 AM,00.01.12,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.35.05 AM,00.02.31,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.35.09 AM,00.00.03,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.37.37 AM,00.01.52,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.37.37 AM,00.00.56,SID,[18] :   Alarme Maximum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,11.37.37 AM,00.09.02,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+NORMAL,28/04/26,11.37.37 AM,00.00.06,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,04/05/26,12.18.44 PM,00.11.04,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,04/05/26,12.18.45 PM,00.13.27,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,04/05/26,12.19.02 PM,04.02.47,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,12.22.26 PM,00.03.23,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,12.22.26 PM,00.00.08,SID,[6] :   Magnéto-thermique Pompe #1 Cent.Hydraulique
+NORMAL,04/05/26,12.22.27 PM,00.03.41,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,04/05/26,12.23.44 PM,00.01.16,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,04/05/26,12.23.45 PM,00.18.27,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+NORMAL,28/04/26,12.28.22 PM,00.32.22,REL,[2]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 2
+NORMAL,28/04/26,12.28.31 PM,00.31.24,REL,[3]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 3
+NORMAL,28/04/26,12.28.35 PM,00.32.38,REL,[0]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 1
+NORMAL,01/05/26,12.45.14 PM,00.53.23,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,12.45.14 PM,00.53.23,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,28/04/26,12.48.21 PM,00.54.45,REL,[1]: Alarme Maximum Pression d'eau Refroidissement Cordes Electrodes
+NORMAL,28/04/26,12.56.59 PM,00.28.20,REL,[3]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 3
+NORMAL,28/04/26,12.56.59 PM,00.28.19,REL,[2]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 2
+NORMAL,28/04/26,12.56.59 PM,00.28.17,REL,[0]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 1
+NORMAL,28/04/26,12.56.59 PM,04.09.10,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,28/04/26,12.57.10 PM,00.00.12,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,04/05/26,01.10.26 PM,03.13.52,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+NORMAL,04/05/26,01.10.26 PM,00.46.40,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+NORMAL,04/05/26,01.10.26 PM,04.54.12,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,04/05/26,01.10.26 PM,02.15.31,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,04/05/26,01.10.26 PM,00.46.40,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,04/05/26,02.16.20 PM,00.25.00,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,04/05/26,02.16.21 PM,00.25.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,04/05/26,02.16.24 PM,00.24.05,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,03.16.56 PM,00.23.49,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+NORMAL,04/05/26,03.17.33 PM,00.01.57,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,04/05/26,03.17.34 PM,00.01.58,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,04/05/26,03.17.37 PM,00.01.00,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,03.34.01 PM,02.23.45,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,03.34.01 PM,02.37.01,ADD,[1] : Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,28/04/26,03.34.01 PM,01.15.38,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,28/04/26,03.34.37 PM,00.31.20,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,03.34.38 PM,02.27.26,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,04/05/26,03.38.41 PM,00.09.45,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,03.38.41 PM,00.13.13,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,04/05/26,03.45.15 PM,00.06.16,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,03.45.15 PM,00.06.16,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,04/05/26,04.08.03 PM,00.15.08,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,04.08.03 PM,00.13.36,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,30/04/26,04.49.02 PM,04.34.58,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,30/04/26,04.49.05 PM,02.43.13,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,29/04/26,04.51.26 PM,00.09.15,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+NORMAL,29/04/26,04.51.26 PM,00.09.15,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,29/04/26,04.51.38 PM,09.19.13,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+NORMAL,29/04/26,04.51.38 PM,08.53.05,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,29/04/26,04.52.15 PM,00.38.32,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,29/04/26,04.52.16 PM,08.53.43,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,29/04/26,04.52.19 PM,00.11.16,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,05.10.48 PM,01.26.26,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,01/05/26,05.12.15 PM,01.27.53,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,05.14.38 PM,00.04.37,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,01/05/26,05.14.38 PM,00.02.22,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,05.14.41 PM,00.03.54,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,07.54.19 PM,02.21.37,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+NORMAL,01/05/26,07.54.19 PM,00.46.25,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,01/05/26,07.54.48 PM,00.01.19,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,01/05/26,07.54.48 PM,01.56.00,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,07.54.51 PM,00.00.36,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,07.55.49 PM,03.33.55,ADD,[1] : Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,28/04/26,07.55.49 PM,03.35.37,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,30/04/26,07.58.56 PM,00.05.13,ADD,"[25]: Début du Cycle Refusé, Silo  vide"
+NORMAL,30/04/26,07.58.56 PM,02.32.28,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,30/04/26,07.58.56 PM,00.05.13,ADD,[9] : Alarme Nivel Silo 5 Ferro-Alliages
+NORMAL,30/04/26,07.58.56 PM,02.33.38,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,30/04/26,07.58.56 PM,01.56.01,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,30/04/26,08.35.09 PM,00.13.40,ADD,"[25]: Début du Cycle Refusé, Silo  vide"
+NORMAL,29/04/26,08.57.41 PM,00.31.37,ADD,[8] : Pre.Alarme Nivel Silo 5 Ferro-Alliages
+NORMAL,01/05/26,10.40.08 PM,02.24.29,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,10.40.21 PM,02.25.51,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,28/04/26,10.45.00 PM,00.11.11,ADD,[1] : Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,28/04/26,10.45.00 PM,00.11.12,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,28/04/26,11.10.07 PM,00.06.50,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,28/04/26,11.10.07 PM,00.06.50,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,29/04/26,12.42.13 AM,00.01.25,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,29/04/26,12.42.13 AM,00.01.26,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,29/04/26,12.42.16 AM,00.01.02,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,12.43.02 AM,00.39.41,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+ALARME,02/05/26,03.47.29 AM,10.14.47,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+ALARME,02/05/26,03.47.29 AM,08.39.36,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,02/05/26,03.47.29 AM,31.46.47,ADD,[9] : Alarme Nivel Silo 5 Ferro-Alliages
+ALARME,02/05/26,03.47.29 AM,31.26.00,ADD,"[25]: Début du Cycle Refusé, Silo  vide"
+ALARME,02/05/26,03.47.29 AM,77.13.41,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+ALARME,02/05/26,03.47.29 AM,77.13.40,ADD,[1] : Alarme Nivel Silo 1 Ferro-Alliages
+ALARME,02/05/26,03.47.43 AM,00.54.08,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,02/05/26,03.47.43 AM,139.49.33,FUM,[14] :   Alarme Temperature Sortié Colecteur Fumees
+ALARME,02/05/26,03.47.43 AM,139.49.33,FUM,[13] :   Pre.Alarme Temperature Sortié Colecteur Fumees
+ALARME,02/05/26,03.47.43 AM,49.34.52,ADD,[8] : Pre.Alarme Nivel Silo 5 Ferro-Alliages
+ALARME,02/05/26,03.47.43 AM,00.51.12,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+ALARME,02/05/26,03.47.43 AM,00.43.57,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,02/05/26,03.47.43 AM,117.33.43,TRF,[16] :  Alarme Séquence de Marche Cabine Transformateur
+ALARME,02/05/26,03.47.43 AM,140.56.40,GEN,[17] : Alarme Dispositif Décentralisée Pupitr PG01
+ALARME,02/05/26,03.47.43 AM,140.56.40,GEN,[16] : Alarme Dispositif Décentralisée Services MCC01
+ALARME,02/05/26,03.47.43 AM,140.56.40,GEN,[14] : Alarme Dispositif Nemo Mesures Primaire
+ALARME,02/05/26,03.47.43 AM,140.56.40,ADD,[13] : Magnéto-thermique Extrator 6 Tremie Ferro-Alliages
+ALARME,02/05/26,03.47.43 AM,140.56.40,ADD,[11] : Magnéto-thermique Extrator 5 Ferro-Alliages
+ALARME,02/05/26,03.47.43 AM,140.56.40,ADD,[9] : Magnéto-thermique Extrator 4 Ferro-Alliages
+ALARME,02/05/26,03.47.43 AM,140.56.40,ADD,[7] : Magnéto-thermique Extrator 3 Ferro-Alliages
+ALARME,02/05/26,03.47.43 AM,140.56.40,ADD,[5] : Magnéto-thermique Extrator 2 Ferro-Alliages
+ALARME,02/05/26,03.47.43 AM,140.56.40,SST,[5] : Alarme MCX Relais Sous-Station
+ALARME,02/05/26,03.47.43 AM,140.56.40,SST,[4] : Pre.Alarme MCX Relais Sous-Station
+ALARME,02/05/26,03.47.43 AM,140.56.40,ADD,[3] : Magnéto-thermique Extrator 1 Ferro-Alliages
+ALARME,02/05/26,03.47.43 AM,140.56.40,SID,[3] :   Manque Alimentation 48Vcc Vannes
+ALARME,02/05/26,03.47.43 AM,140.56.40,SID,[2] :   Manque Alimentation 110Vac Auxiliaire
+ALARME,02/05/26,03.47.43 AM,140.56.40,ADD,[0]: Arret d'Urgence Ferro-Alliages
+ALARME,02/05/26,03.47.43 AM,140.56.40,GEN,[0] : Arret d'Urgence General
+ALARME,02/05/26,03.47.43 AM,140.56.40,FUM,[0] :   Arret d'Urgence aspiration Fumees
+ALARME,02/05/26,03.47.43 AM,140.45.55,SID,[7] :   Alarme séquence Marche Pompe #1 Cent.Hydraulique
+ALARME,02/05/26,03.47.43 AM,140.45.20,SID,[10]:   Alarme séquence Marche Pompe #2 Cent.Hydraulique
+ALARME,02/05/26,03.47.43 AM,140.25.05,TRF,[11] : Thermique Pompe #1 Transformateur
+ALARME,02/05/26,03.47.43 AM,140.25.04,TRF,[12] :  Thermique Pompe #2 Transformateur
+ALARME,02/05/26,03.47.43 AM,140.25.03,TRF,[10]:  Alarme Débit d'huile Minimum Pompe #2 Transformateur
+ALARME,02/05/26,03.47.43 AM,139.51.47,TRF,[8] :  Alarme Débit d'eau Minimum Pompe #2 Transformateur
+ALARME,02/05/26,03.47.43 AM,139.51.47,TRF,[7] :  Alarme Débit d'eau Minimum Pompe #1 Transformateur
+ALARME,02/05/26,03.47.43 AM,139.49.35,RAF,[5] :   Alarme Temperature d'eau entrée Voute
+ALARME,02/05/26,03.47.43 AM,139.49.32,FUM,[8] :   Alarme séquence Vanne2 Isolation Aspiration Fumees
+ALARME,02/05/26,03.47.43 AM,139.36.15,TRF,[1] :  Magnéto-thermique Alimentation Pompe1 et 2 Transformateur
+ALARME,02/05/26,03.47.43 AM,43.04.49,RAF,[2] :   Alarme Minimum Debit deau Refroidissement Voute
+ALARME,02/05/26,03.47.43 AM,136.41.56,COM,[0] :  Magnéto-thermique  Puissance Commutateur Transformateur OLTC
+ALARME,02/05/26,03.47.43 AM,136.37.22,SID,[9] :   Magnéto-thermique Pompe #2 Cent.Hydraulique
+ALARME,02/05/26,03.47.43 AM,88.11.01,SID,[18] :   Alarme Maximum Nivel Res.-Aire Cent.Hydraulique
+ALARME,02/05/26,03.47.43 AM,87.54.07,REL,[1]: Alarme Maximum Pression d'eau Refroidissement Cordes Electrodes
+ALARME,02/05/26,03.47.43 AM,87.19.04,REL,[3]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 3
+ALARME,02/05/26,03.47.43 AM,87.19.03,REL,[2]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 2
+ALARME,02/05/26,03.47.43 AM,87.19.01,REL,[0]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 1
+ALARME,02/05/26,03.47.43 AM,59.05.32,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+ALARME,02/05/26,03.47.43 AM,59.05.32,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,05/05/26,09.57.58 AM,25.41.43,FUM,[14] :   Alarme Temperature Sortié Colecteur Fumees
+ALARME,05/05/26,09.57.58 AM,25.41.43,FUM,[13] :   Pre.Alarme Temperature Sortié Colecteur Fumees
+ALARME,05/05/26,09.57.58 AM,21.35.37,SID,[9] :   Magnéto-thermique Pompe #2 Cent.Hydraulique
+ALARME,05/05/26,09.57.58 AM,07.22.04,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+ALARME,05/05/26,09.57.58 AM,07.22.04,GEN,[4] : Barrieres de sécurité Four-Poche
+ALARME,05/05/26,09.57.58 AM,01.14.39,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+ALARME,05/05/26,09.57.58 AM,01.02.21,SID,[6] :   Magnéto-thermique Pompe #1 Cent.Hydraulique
+ALARME,05/05/26,09.57.58 AM,01.00.45,REL,[1]: Alarme Maximum Pression d'eau Refroidissement Cordes Electrodes
+ALARME,05/05/26,09.57.58 AM,00.58.45,REL,[2]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 2
+ALARME,05/05/26,09.57.58 AM,00.58.45,REL,[0]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 1
+ALARME,05/05/26,09.57.58 AM,00.58.44,REL,[3]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 3
+ALARME,05/05/26,09.57.58 AM,21.34.11,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+ALARME,05/05/26,09.57.58 AM,21.34.11,SID,[0] :  Arret d'Urgence Système Hydraulique
+ALARME,05/05/26,09.57.58 AM,19.04.50,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+ALARME,05/05/26,09.57.58 AM,18.42.21,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,30/04/26,01.18.25 AM,08.37.22,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,01.38.21 AM,08.13.02,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,01.39.16 AM,08.12.47,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,30/04/26,02.12.50 AM,05.14.48,ADD,[8] : Pre.Alarme Nivel Silo 5 Ferro-Alliages
+NORMAL,30/04/26,02.30.21 AM,18.57.57,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+NORMAL,05/05/26,02.35.53 AM,10.41.25,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,05/05/26,02.35.53 AM,15.40.58,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,02/05/26,02.53.34 AM,03.39.42,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,02/05/26,02.54.49 AM,03.40.03,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,02/05/26,02.56.30 AM,07.03.01,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,30/04/26,02.59.40 AM,02.48.32,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,30/04/26,03.00.51 AM,01.42.25,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,02/05/26,03.03.45 AM,00.08.56,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,03.30.22 AM,22.46.39,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,01/05/26,03.31.29 AM,01.52.13,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,03.38.33 AM,02.00.12,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,03.39.31 AM,00.08.02,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,30/04/26,04.43.43 AM,12.29.59,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,29/04/26,07.32.24 AM,31.29.03,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+NORMAL,28/04/26,07.47.28 AM,20.40.45,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,29/04/26,07.58.32 AM,07.17.44,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,29/04/26,07.58.32 AM,08.55.14,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,30/04/26,08.13.46 AM,08.02.39,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,05/05/26,08.43.18 AM,16.50.22,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,08.47.48 AM,33.36.21,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+NORMAL,28/04/26,08.47.48 AM,01.00.20,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,28/04/26,08.47.48 AM,33.36.21,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,08.48.08 AM,16.50.16,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,05/05/26,08.55.36 AM,20.33.17,SID,[6] :   Magnéto-thermique Pompe #1 Cent.Hydraulique
+NORMAL,28/04/26,11.25.47 AM,48.22.52,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.26.22 AM,02.38.34,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.26.40 AM,52.35.37,SID,[18] :   Alarme Maximum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,11.26.50 AM,00.01.03,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.26.58 AM,00.00.36,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.27.11 AM,02.39.23,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+NORMAL,28/04/26,11.27.11 AM,00.00.13,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.27.38 AM,00.00.48,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.28.32 AM,00.01.21,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.28.35 AM,00.01.24,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+NORMAL,28/04/26,11.28.35 AM,00.00.02,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.29.35 AM,00.01.57,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.32.34 AM,00.03.59,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.33.52 AM,00.04.17,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.35.06 AM,00.02.32,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,11.35.45 AM,00.01.53,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,11.36.41 AM,00.10.01,SID,[18] :   Alarme Maximum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,11.37.31 AM,00.02.25,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,01/05/26,11.51.50 AM,08.13.17,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,11.51.50 AM,17.48.55,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,28/04/26,11.53.35 AM,04.06.07,REL,[1]: Alarme Maximum Pression d'eau Refroidissement Cordes Electrodes
+NORMAL,30/04/26,12.14.03 PM,09.14.23,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,04/05/26,12.18.46 PM,00.13.28,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,04/05/26,12.19.03 PM,04.02.48,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,12.22.28 PM,00.03.42,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,04/05/26,12.23.46 PM,00.18.28,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+NORMAL,04/05/26,12.23.46 PM,00.01.18,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,28/04/26,12.28.39 PM,00.31.32,REL,[3]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 3
+NORMAL,28/04/26,12.28.40 PM,00.32.40,REL,[2]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 2
+NORMAL,28/04/26,12.28.42 PM,00.32.45,REL,[0]: Alarme minimum Debit d'eau Refroidissement Cordes Electrode 1
+NORMAL,28/04/26,12.56.58 PM,21.16.49,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,28/04/26,12.56.59 PM,20.59.43,ADD,[1] : Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,28/04/26,01.07.11 PM,04.19.22,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,28/04/26,01.10.15 PM,04.22.06,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,01.51.20 PM,01.43.39,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,04/05/26,01.51.21 PM,05.35.06,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,04/05/26,01.52.19 PM,01.33.15,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,30/04/26,02.05.51 PM,11.04.59,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,02.18.22 PM,01.21.24,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,04/05/26,02.53.07 PM,04.56.33,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+NORMAL,28/04/26,03.03.16 PM,03.27.31,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,04/05/26,03.15.36 PM,01.24.16,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,04/05/26,03.15.36 PM,01.24.15,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,04/05/26,03.16.37 PM,01.24.18,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,03.25.28 PM,00.09.52,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,04/05/26,03.28.56 PM,00.12.19,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,03.38.59 PM,00.10.03,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,03.38.59 PM,00.13.31,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,03.44.21 PM,03.52.30,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,03.44.21 PM,03.52.30,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,04/05/26,03.52.55 PM,00.13.56,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,04/05/26,03.54.27 PM,00.15.28,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,29/04/26,04.13.43 PM,15.32.56,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,28/04/26,04.20.12 PM,02.01.49,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,28/04/26,04.21.54 PM,03.24.54,ADD,[1] : Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,29/04/26,04.41.03 PM,15.59.49,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,29/04/26,04.42.10 PM,29.13.34,SID,[13] :   Alarme séquence Marche Pompe Ricirculation Cent.Hydraulique
+NORMAL,29/04/26,04.42.10 PM,29.04.38,SID,[0] :  Arret d'Urgence Système Hydraulique
+NORMAL,01/05/26,05.10.01 PM,13.39.38,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,01/05/26,05.10.47 PM,13.31.15,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,05.12.16 PM,01.27.54,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,30/04/26,05.25.18 PM,05.11.14,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,30/04/26,05.26.28 PM,03.20.37,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,01/05/26,05.32.41 PM,39.02.19,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+NORMAL,01/05/26,05.58.47 PM,00.46.31,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,30/04/26,06.02.55 PM,09.49.08,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,01/05/26,07.07.53 PM,03.23.31,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,01/05/26,07.53.28 PM,02.43.27,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,01/05/26,07.54.15 PM,02.43.27,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,30/04/26,08.00.42 PM,00.06.59,ADD,[9] : Alarme Nivel Silo 5 Ferro-Alliages
+NORMAL,01/05/26,08.14.30 PM,02.15.42,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,08.15.39 PM,00.21.24,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,30/04/26,08.21.29 PM,00.27.46,ADD,"[25]: Début du Cycle Refusé, Silo  vide"
+NORMAL,29/04/26,08.58.01 PM,00.31.57,ADD,[8] : Pre.Alarme Nivel Silo 5 Ferro-Alliages
+NORMAL,28/04/26,10.33.48 PM,06.13.36,ADD,[0] : Pre.Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,28/04/26,10.33.49 PM,06.11.55,ADD,[1] : Alarme Nivel Silo 1 Ferro-Alliages
+NORMAL,28/04/26,11.03.17 PM,09.56.06,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,28/04/26,11.03.17 PM,35.56.35,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,01/05/26,11.13.51 PM,02.59.21,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,01/05/26,11.14.45 PM,02.59.06,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
+NORMAL,28/04/26,12.03.21 AM,10.45.51,GEN,[15] : Alarme Dispositif Sidermes Mesures Temperature Acier
+NORMAL,30/04/26,12.11.07 AM,16.12.35,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,30/04/26,12.11.07 AM,16.12.35,GEN,[4] : Barrieres de sécurité Four-Poche
+NORMAL,29/04/26,12.40.47 AM,09.37.30,SID,[22] :   Alarme Minimum Nivel Tank Cent.Hydraulique
+NORMAL,29/04/26,12.40.48 AM,01.37.30,SST,[7] : Alarme ne pas Autorisation Fermé Isolator Q0 Sous-Station
+NORMAL,29/04/26,12.41.14 AM,11.30.59,SID,[17] :   Alarme Minimum Nivel Res.-Aire Cent.Hydraulique
